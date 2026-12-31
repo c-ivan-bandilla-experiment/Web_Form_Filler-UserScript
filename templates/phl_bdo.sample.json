@@ -1,0 +1,45 @@
+{
+  "firstname": "JUAN",
+  "middlename": "SANTOS",
+  "lastname": "DELA CRUZ",
+  "salutation": "",
+  "birthMonth": "10",
+  "birthDay": "27",
+  "birthYear": "1995",
+  "mobileNumber": "9171234567",
+  "email": "juan.delacruz@example.com",
+  "homeAreaCode": "100000000",
+  "telephone": "",
+  "homeAddress": {
+    "street": "123 RIZAL ST",
+    "subdivision": "SAN LORENZO VILLAGE",
+    "country": "Philippines",
+    "province": "Metro Manila",
+    "city": "Quezon City",
+    "barangay": "Diliman",
+    "zipCode": "1101",
+    "homeOwnership": "",
+    "lengthOfStayYears": "5",
+    "lengthOfStayMonths": "0"
+  },
+  "alternateAddress": {
+    "hasAlternateAddress": false,
+    "street": "",
+    "subdivision": "",
+    "country": "Philippines",
+    "province": "Metro Manila",
+    "city": "",
+    "barangay": "",
+    "zipCode": ""
+  },
+  "personalDetails": {
+    "countryOfBirth": "PHILIPPINES",
+    "citizenship": "FILIPINO",
+    "gender": "1",
+    "civilStatus": "1"
+  },
+  "idDetails": {
+    "idType": "Philippine Identification System or PhilID and ePhilID",
+    "idNumber": ""
+  }
+}

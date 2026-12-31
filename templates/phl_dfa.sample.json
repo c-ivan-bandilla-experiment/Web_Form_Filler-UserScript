@@ -1,0 +1,64 @@
+{
+  "site": {
+    "defaultSiteId": "6",
+    "targetSiteIds": "490,13,704,488,4,6,5,9,7,423",
+    "checkDelayMs": "1500"
+  },
+  "personal": {
+    "agreeWarning": true,
+    "phoneNumber": "",
+    "mobileNumber": "639171234567",
+    "email": "juan.delacruz@gmail.com",
+    "lastName": "DELA CRUZ",
+    "firstName": "JUAN",
+    "middleName": "SANTOS",
+    "birthMonth": "10",
+    "birthDay": "27",
+    "birthYear": "1995",
+    "gender": "M",
+    "civilStatus": "S",
+    "birthLegitimacy": "L",
+    "birthCountry": "PHL",
+    "pobProvince": "LAGUNA",
+    "pobMunicipality": "CALAMBA",
+    "companionName": "",
+    "companionRelationship": "",
+    "companionContact": ""
+  },
+  "family": {
+    "fatherLastName": "DELA CRUZ",
+    "fatherFirstName": "PEDRO",
+    "fatherMiddleName": "REYES",
+    "fatherCitizenship": "PHL",
+    "motherMaidenLastName": "SANTOS",
+    "motherFirstName": "MARIA",
+    "motherMaidenMiddleName": "LOPEZ",
+    "motherCitizenship": "PHL",
+    "spouseLastName": "",
+    "spouseFirstName": "",
+    "spouseMiddleName": "",
+    "spouseCitizenship": "PHL"
+  },
+  "application": {
+    "applicationType": "N",
+    "oldPassportNumber": "",
+    "oldPassportIssueMonth": "",
+    "oldPassportIssueDay": "",
+    "oldPassportIssueYear": "",
+    "oldPassportPlaceIssued": "",
+    "citizenshipBasis": "B",
+    "citizenshipRemarks": "",
+    "hasForeignPassport": false,
+    "foreignCountry": "",
+    "emergencyContactPerson": "MARIA SANTOS DELA CRUZ",
+    "emergencyContactNumber": "639179876543"
+  },
+  "contact": {
+    "completeAddress": "123 RIZAL ST, BRGY. POBLACION",
+    "city": "CALAMBA",
+    "province": "LAGUNA",
+    "occupation": "ENGINEER",
+    "officeNumber": "",
+    "officeAddress": ""
+  }
+}

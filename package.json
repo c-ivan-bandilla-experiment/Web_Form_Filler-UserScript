@@ -1,0 +1,14 @@
+{
+  "name": "form-filler-userscripts",
+  "version": "0.1.0-alpha.1",
+  "private": true,
+  "type": "module",
+  "description": "Sharable Tampermonkey userscripts for government and bank forms (BDO, DFA, Virtual Pag-IBIG).",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/dev.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}
